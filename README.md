@@ -20,7 +20,6 @@ My focus areas:
 | Damn Vulnerable DeFi | Reentrancy, price oracle manipulation | Hardhat | ✅ |
 | Simple DAO Audit | Access control, initialization | Foundry | ✅ |
 | Custom NFT Marketplace | Front-running mitigation | Slither | 🔄 |
-| 
 
 
 ## Connect
