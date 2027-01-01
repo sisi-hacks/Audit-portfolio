@@ -68,6 +68,7 @@ I want to understand:
 Where possible, my research is supported by code, tests, proof-of-concepts, on-chain evidence, or a clear technical explanation.
 
 ## Writing & Research
+**[All my articles and hack analyses](writeups/README.md)**
 
 I also publish security research and educational content through **Security with Sisi**.
 
