@@ -1,0 +1,4 @@
+- [ ] Written permission or program rules allow publication
+- [ ] Fix deployed and verified
+- [ ] No secrets, private code or unfixed issues
+- [ ] I reproduced the PoC myself
